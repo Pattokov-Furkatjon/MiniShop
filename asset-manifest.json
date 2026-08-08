@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/MiniShop/static/css/main.e19db873.css",
+    "main.js": "/MiniShop/static/js/main.932e4081.js",
+    "index.html": "/MiniShop/index.html",
+    "main.e19db873.css.map": "/MiniShop/static/css/main.e19db873.css.map",
+    "main.932e4081.js.map": "/MiniShop/static/js/main.932e4081.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e19db873.css",
+    "static/js/main.932e4081.js"
+  ]
+}
