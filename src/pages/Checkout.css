@@ -1,0 +1,236 @@
+.checkout-page {
+  padding: 40px 0;
+  min-height: calc(100vh - 100px);
+}
+
+.checkout-page h1 {
+  margin-bottom: 30px;
+  color: var(--dark);
+}
+
+.savatcha-bo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-layout {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 30px;
+}
+
+.checkout-forma {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.forma-qism {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.forma-qism h2 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--dark);
+  border-bottom: 2px solid var(--gray-light);
+  padding-bottom: 12px;
+}
+
+.forma-guruh {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.forma-guruh label {
+  font-weight: 600;
+  color: var(--dark);
+  font-size: 14px;
+}
+
+.forma-guruh input,
+.forma-guruh textarea {
+  padding: 12px 14px;
+  border: 2px solid var(--gray-light);
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.forma-guruh input:focus,
+.forma-guruh textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.forma-guruh input.input-error,
+.forma-guruh textarea.input-error {
+  border-color: var(--error);
+}
+
+.forma-guruh input.input-error:focus,
+.forma-guruh textarea.input-error:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.xato-matn {
+  color: var(--error);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.forma-tugmalar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.checkout-qorum {
+  height: fit-content;
+}
+
+.qorum-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 100px;
+}
+
+.qorum-card h2 {
+  margin: 0;
+  font-size: 18px;
+  color: var(--dark);
+}
+
+.qorum-mahsulotlar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.qorum-qatori {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--gray-light);
+  font-size: 13px;
+}
+
+.qorum-qatori span:first-child {
+  color: var(--dark);
+  font-weight: 500;
+}
+
+.qorum-narx {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.qorum-jami {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 2px solid var(--gray-light);
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--dark);
+}
+
+.jami-narx {
+  color: var(--primary);
+  font-size: 20px;
+}
+
+.btn-lg {
+  padding: 14px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 8px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .qorum-card {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .checkout-forma {
+    padding: 20px;
+  }
+
+  .forma-qism {
+    gap: 16px;
+  }
+
+  .forma-guruh input,
+  .forma-guruh textarea {
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .checkout-page {
+    padding: 20px 0;
+  }
+
+  .checkout-forma {
+    padding: 16px;
+  }
+
+  .forma-qism h2 {
+    font-size: 16px;
+  }
+
+  .forma-guruh label {
+    font-size: 13px;
+  }
+
+  .forma-guruh input,
+  .forma-guruh textarea {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .btn-lg {
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+}

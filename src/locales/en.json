@@ -1,0 +1,89 @@
+{
+  "header": {
+    "logo": "🛍️ MiniShop",
+    "home": "Home",
+    "cart": "Cart"
+  },
+  "home": {
+    "title": "MiniShop — Online Store",
+    "search": "🔍 Search Products...",
+    "allCategories": "All",
+    "clothing": "Clothing",
+    "accessories": "Accessories",
+    "electronics": "Electronics",
+    "sortBy": "Sort by",
+    "newest": "Newest",
+    "lowToHigh": "Price: Low to High",
+    "highToLow": "Price: High to Low",
+    "noResults": "❌ No products found"
+  },
+  "product": {
+    "add": "➕ Add",
+    "price": "Price",
+    "category": "Category",
+    "description": "Description",
+    "addToCart": "✓ Add to Cart",
+    "back": "← Back",
+    "similarProducts": "Similar Products",
+    "details": "Product Details",
+    "notFound": "❌ Product not found"
+  },
+  "cart": {
+    "title": "🛒 Cart",
+    "empty": "Cart is empty",
+    "quantity": "Quantity",
+    "total": "Total",
+    "totalPrice": "Total Price",
+    "checkout": "✓ Checkout",
+    "back": "← Back",
+    "remove": "Remove",
+    "items": "Items",
+    "orderSummary": "Order Summary"
+  },
+  "checkout": {
+    "title": "📋 Checkout",
+    "personalInfo": "Personal Information",
+    "fullName": "Full Name",
+    "phone": "Phone Number",
+    "address": "Address",
+    "orderSummary": "Order Summary",
+    "submit": "✓ Confirm Order",
+    "back": "← Back",
+    "errors": {
+      "name": "Please enter your name",
+      "phone": "Please enter a valid phone number",
+      "address": "Please enter your address"
+    }
+  },
+  "footer": {
+    "company": "MiniShop",
+    "subtitle": "Modern online store, convenient shopping",
+    "links": "Links",
+    "contact": "Contact",
+    "phone": "Phone",
+    "email": "Email",
+    "copyright": "© 2024 MiniShop. All rights reserved."
+  },
+  "language": {
+    "select": "Language"
+  },
+  "products": {
+    "1": { "nomi": "Blue T-Shirt", "tavsif": "Made from quality cotton material" },
+    "2": { "nomi": "Black Jeans", "tavsif": "Classic black jeans" },
+    "3": { "nomi": "White Shoes", "tavsif": "Comfortable and modern shoes" },
+    "4": { "nomi": "Red Hat", "tavsif": "New style hat" },
+    "5": { "nomi": "Watch", "tavsif": "Electronic watch" },
+    "6": { "nomi": "Sunglasses", "tavsif": "Sun protection glasses" },
+    "7": { "nomi": "Smartphone", "tavsif": "Latest smartphone" },
+    "8": { "nomi": "Laptop", "tavsif": "Powerful laptop" },
+    "9": { "nomi": "Bag", "tavsif": "Stylish bag" },
+    "10": { "nomi": "Yellow T-Shirt", "tavsif": "Yellow cotton t-shirt" },
+    "11": { "nomi": "White Scarf", "tavsif": "Warm white scarf" },
+    "12": { "nomi": "Backpack", "tavsif": "Comfortable backpack" }
+  },
+  "categories": {
+    "Kiyim": "Clothing",
+    "Aksessuar": "Accessories",
+    "Elektronika": "Electronics"
+  }
+}

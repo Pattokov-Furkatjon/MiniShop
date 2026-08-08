@@ -1,0 +1,290 @@
+.savatcha-page {
+  padding: 40px 0;
+  min-height: calc(100vh - 100px);
+}
+
+.savatcha-page h1 {
+  margin-bottom: 30px;
+  color: var(--dark);
+}
+
+.savatcha-bo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.bo-matn {
+  font-size: 18px;
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+
+.savatcha-layout {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 30px;
+}
+
+.savatcha-ro {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.savatcha-qator {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 80px 1fr 150px 120px 60px;
+  gap: 20px;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.qator-rasm {
+  font-size: 60px;
+  text-align: center;
+}
+
+.qator-matn {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.qator-nomi {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--dark);
+}
+
+.qator-kategoriya {
+  margin: 0;
+  font-size: 12px;
+  color: var(--gray);
+  text-transform: uppercase;
+}
+
+.qator-narx {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.qator-miqdor {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn-qator {
+  padding: 6px 10px;
+  border: 1px solid var(--gray-light);
+  background-color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.btn-qator:hover {
+  background-color: var(--light);
+  border-color: var(--primary);
+}
+
+.miqdor-input {
+  width: 50px;
+  text-align: center;
+  padding: 6px 8px;
+  border: 1px solid var(--gray-light);
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.miqdor-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.qator-jami {
+  font-weight: bold;
+  font-size: 16px;
+  color: var(--primary);
+  text-align: right;
+}
+
+.savatcha-qorum {
+  height: fit-content;
+}
+
+.qorum-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 100px;
+}
+
+.qorum-card h2 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--dark);
+}
+
+.qorum-qator {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--gray-light);
+  font-size: 14px;
+}
+
+.qorum-qator strong {
+  color: var(--dark);
+  font-weight: 600;
+}
+
+.jami-narx {
+  font-size: 20px !important;
+  color: var(--primary) !important;
+}
+
+.btn-lg {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .savatcha-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .qorum-card {
+    position: static;
+  }
+
+  .savatcha-qator {
+    grid-template-columns: 60px 1fr;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .qator-rasm {
+    font-size: 40px;
+    grid-row: span 3;
+  }
+
+  .qator-matn {
+    grid-column: 2;
+  }
+
+  .qator-miqdor {
+    grid-column: 2;
+    margin-top: 8px;
+  }
+
+  .qator-jami {
+    grid-column: 2;
+    text-align: left;
+  }
+
+  .btn-sm {
+    grid-column: 2;
+    justify-self: end;
+  }
+
+  .qator-nomi {
+    font-size: 14px;
+  }
+
+  .btn-qator,
+  .miqdor-input {
+    padding: 4px 6px;
+    font-size: 12px;
+  }
+
+  .miqdor-input {
+    width: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .savatcha-page {
+    padding: 20px 0;
+  }
+
+  .savatcha-qator {
+    grid-template-columns: 50px 1fr;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .qator-rasm {
+    font-size: 30px;
+  }
+
+  .qator-nomi {
+    font-size: 13px;
+  }
+
+  .qator-kategoriya {
+    font-size: 11px;
+  }
+
+  .btn-qator {
+    padding: 3px 5px;
+    font-size: 11px;
+  }
+
+  .miqdor-input {
+    width: 35px;
+    padding: 3px 5px;
+    font-size: 11px;
+  }
+
+  .qator-jami {
+    font-size: 12px;
+  }
+
+  .qorum-card {
+    padding: 16px;
+  }
+
+  .qorum-card h2 {
+    font-size: 16px;
+  }
+
+  .qorum-qator {
+    font-size: 12px;
+  }
+
+  .jami-narx {
+    font-size: 16px !important;
+  }
+
+  .btn-lg {
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+}

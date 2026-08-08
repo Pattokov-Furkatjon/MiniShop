@@ -1,0 +1,89 @@
+{
+  "header": {
+    "logo": "🛍️ MiniShop",
+    "home": "Bosh sahifa",
+    "cart": "Savatcha"
+  },
+  "home": {
+    "title": "MiniShop — Onlayn Do'kon",
+    "search": "🔍 Mahsulot izlash...",
+    "allCategories": "Hammasi",
+    "clothing": "Kiyim",
+    "accessories": "Aksessuar",
+    "electronics": "Elektronika",
+    "sortBy": "Saralash",
+    "newest": "Yangi",
+    "lowToHigh": "Arzondan qimmatga",
+    "highToLow": "Qimmatdan arzonga",
+    "noResults": "❌ Mahsulot topilmadi"
+  },
+  "product": {
+    "add": "➕ Qo'sh",
+    "price": "Narx",
+    "category": "Kategoriya",
+    "description": "Tavsif",
+    "addToCart": "✓ Savatchaga qo'shish",
+    "back": "← Orqaga",
+    "similarProducts": "O'xshash Mahsulotlar",
+    "details": "Mahsulot Tafsiloti",
+    "notFound": "❌ Mahsulot topilmadi"
+  },
+  "cart": {
+    "title": "🛒 Savatcha",
+    "empty": "Savatcha bo'sh",
+    "quantity": "Miqdor",
+    "total": "Jami",
+    "totalPrice": "Jami Summa",
+    "checkout": "✓ Checkout",
+    "back": "← Orqaga",
+    "remove": "Ochirish",
+    "items": "Mahsulotlar",
+    "orderSummary": "Buyurtma Xulosasi"
+  },
+  "checkout": {
+    "title": "📋 Buyurtma",
+    "personalInfo": "Shaxsiy Ma'lumotlar",
+    "fullName": "Ism Familiya",
+    "phone": "Telefon Raqami",
+    "address": "Manzil",
+    "orderSummary": "Buyurtma Xulosasi",
+    "submit": "✓ Buyurtmani Tasdiq",
+    "back": "← Orqaga",
+    "errors": {
+      "name": "Ismingizni kiriting",
+      "phone": "To'g'ri telefon raqami kiriting",
+      "address": "Manzilni kiriting"
+    }
+  },
+  "footer": {
+    "company": "MiniShop",
+    "subtitle": "Zamonaviy onlayn do'kon, qulay xaridlar",
+    "links": "Muddao",
+    "contact": "Aloqa",
+    "phone": "Telefon",
+    "email": "Email",
+    "copyright": "© 2024 MiniShop. Barcha huquqlar himoyalangan."
+  },
+  "language": {
+    "select": "Til"
+  },
+  "products": {
+    "1": { "nomi": "Ko'k T-Shirt", "tavsif": "Sifatli pamuk materialidan tayyorlangan" },
+    "2": { "nomi": "Qora Jeans", "tavsif": "Klassik qora jeans" },
+    "3": { "nomi": "Oq Ayakkabi", "tavsif": "Qulay va zamonaviy ayakkabi" },
+    "4": { "nomi": "Qizil Shlyapa", "tavsif": "Yangi uslub shlyapa" },
+    "5": { "nomi": "Soat", "tavsif": "Elektronik soat" },
+    "6": { "nomi": "Koʻzoynak", "tavsif": "Quyosh koʻzoynak" },
+    "7": { "nomi": "Smartfon", "tavsif": "Eng yangi smartfon" },
+    "8": { "nomi": "Noutbuk", "tavsif": "Kuchli noutbuk" },
+    "9": { "nomi": "Qolqo'l Savatcha", "tavsif": "Jozibador sumka" },
+    "10": { "nomi": "Sariq Futbolka", "tavsif": "Sariq paxta futbolka" },
+    "11": { "nomi": "Oq Shum", "tavsif": "Iliq oq shum" },
+    "12": { "nomi": "Shuv", "tavsif": "Qulay shuv" }
+  },
+  "categories": {
+    "Kiyim": "Kiyim",
+    "Aksessuar": "Aksessuar",
+    "Elektronika": "Elektronika"
+  }
+}
