@@ -13,7 +13,7 @@ function App() {
   return (
     <LanguageProvider>
       <CartProvider>
-        <BrowserRouter>
+        <BrowserRouter basename="/MiniShop">   {/* <--- SHU QATOR */}
           <div className="app">
             <Header />
             <main className="main-content">
